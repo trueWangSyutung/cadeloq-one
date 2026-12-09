@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://truewangsyutung.github.io/cadeloq-one/sitemap.xml

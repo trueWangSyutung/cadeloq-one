@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CADELOQ One — The bike computer that talks you through the ride</title>
+<meta name="description" content="CADELOQ One is a smart cycling computer with encrypted navigation, ride recording and safety alerts — and a voice layer built with PyAI that keeps your eyes on the road.">
+<meta name="theme-color" content="#050607">
+<link rel="canonical" href="https://truewangsyutung.github.io/cadeloq-one/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CADELOQ">
+<meta property="og:title" content="CADELOQ One — Smart Cycling Computer">
+<meta property="og:description" content="Navigation, sensors and safety on the bars. A voice layer that keeps your eyes on the road.">
+<meta property="og:url" content="https://truewangsyutung.github.io/cadeloq-one/">
+<meta property="og:image" content="https://truewangsyutung.github.io/cadeloq-one/assets/og.jpg">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CADELOQ One — Smart Cycling Computer">
+<meta name="twitter:description" content="Navigation, sensors and safety on the bars. A voice layer that keeps your eyes on the road.">
+<meta name="twitter:image" content="https://truewangsyutung.github.io/cadeloq-one/assets/og.jpg">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "CADELOQ One",
+  "category": "Smart Cycling Computer",
+  "description": "A smart cycling computer with on-device navigation, encrypted BLE links, ride recording and safety alerts, plus a planned realtime voice layer built with PyAI.",
+  "brand": { "@type": "Brand", "name": "CADELOQ" },
+  "url": "https://truewangsyutung.github.io/cadeloq-one/"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="CADELOQ home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-word">CADELOQ<span class="brand-q">Q</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#product">Product</a>
+      <a href="#voice">Voice</a>
+      <a href="#plan">Plan</a>
+      <a href="#team">Team</a>
+      <a class="nav-cta" href="https://github.com/trueWangSyutung" target="_blank" rel="noopener">Follow the build</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Prototype in development · 2026</p>
+        <h1>The bike computer that <span class="accent">talks you through the ride.</span></h1>
+        <p class="lead">CADELOQ One puts navigation, sensors and safety on a dedicated ride display — then adds a voice that keeps your eyes on the road and your hands on the bars.</p>
+        <div class="actions">
+          <a class="button" href="#product">Explore CADELOQ One</a>
+          <a class="text-link" href="#voice">Our voice roadmap <span aria-hidden="true">→</span></a>
+        </div>
+        <dl class="stats">
+          <div><dt>480 × 320</dt><dd>ride display</dd></div>
+          <div><dt>AES-CCM</dt><dd>encrypted device link</dd></div>
+          <div><dt>Offline-first</dt><dd>navigation &amp; ride logs</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-visual reveal">
+        <div class="hero-frame">
+          <img src="assets/hero.jpg" width="1672" height="941" alt="CADELOQ One boot screen: white CADELOQ wordmark with a teal Q, 'One — Smart Cycling Computer', and a winding teal road through dark mountains.">
+        </div>
+        <figcaption>CADELOQ One · Smart Cycling Computer</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Product -->
+  <section class="section" id="product">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">The device</p>
+        <h2>Navigation without a phone mount.</h2>
+        <p class="section-lead">A purpose-built ride computer for people who would rather look at the road than at a bar-mounted phone. Route previews, turn cues and ride data are generated on-device and streamed over a private, encrypted link.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal">
+          <span class="card-icon" aria-hidden="true">↱</span>
+          <h3>Turn-by-turn on the bars</h3>
+          <p>Route previews, distance to the next turn, re-route and arrival flags arrive as compact frames — designed for glanceability at speed.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon" aria-hidden="true">⌁</span>
+          <h3>Encrypted by design</h3>
+          <p>QR challenge–response pairing with HMAC-SHA256, then AES-CCM protected frames. Session keys stay on the device and in the app.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon" aria-hidden="true">◎</span>
+          <h3>Rides that record themselves</h3>
+          <p>Speed, distance, elevation and BLE sensor data are logged locally. Cloud sync is opt-in, deletable, and never required to ride.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon" aria-hidden="true">△</span>
+          <h3>Safety built in</h3>
+          <p>Fall detection raises an alert over BLE and the companion app notifies once — no subscription, no always-on cloud dependency.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon" aria-hidden="true">◈</span>
+          <h3>A companion that belongs</h3>
+          <p>A liquid-glass companion app for maps, routes, sensor pairing and ride history. Signed server-side routing keeps map credentials off the phone.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-icon" aria-hidden="true">⌂</span>
+          <h3>Open foundation</h3>
+          <p>ESP32-S3 hardware running the openvela RTOS, with a signed cloud routing proxy. Built on an open foundation, with the riding experience kept in our hands.</p>
+        </article>
+      </div>
+
+      <div class="spec-strip reveal" aria-label="Specifications">
+        <div><span>Display</span><strong>3.5&quot; · 480 × 320</strong></div>
+        <div><span>Compute</span><strong>ESP32-S3</strong></div>
+        <div><span>Link</span><strong>BLE 5 · AES-CCM</strong></div>
+        <div><span>Platform</span><strong>openvela RTOS</strong></div>
+        <div><span>App</span><strong>Flutter companion</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voice -->
+  <section class="section section-alt" id="voice">
+    <div class="container voice-grid">
+      <div class="voice-copy reveal">
+        <p class="eyebrow">Voice, on the road</p>
+        <h2>Your eyes belong on the road.<br><span class="accent">Your ears don&rsquo;t have to miss a thing.</span></h2>
+        <p class="section-lead">Glancing down at a screen is the wrong interaction at 30&nbsp;km/h. We are building a voice layer on top of CADELOQ One with <a href="https://pyai.com" target="_blank" rel="noopener">PyAI</a>&rsquo;s realtime speech stack — so the computer can speak first, and listen when you talk back.</p>
+        <ul class="voice-why">
+          <li><strong>Realtime by default.</strong> Turn prompts and warnings need to land before the junction, not after it. We are targeting sub-second speech on real rides.</li>
+          <li><strong>Wind is the enemy.</strong> Telephony-grade audio pipelines and multilingual voices help us test English and Chinese in noisy, fast-moving conditions.</li>
+          <li><strong>Voice in, insight out.</strong> The same stack can transcribe a ride, summarise it and read it back while you cool down.</li>
+        </ul>
+        <p class="fineprint">Voice features are in prototype planning. They are not shipping today; the roadmap below is what we intend to build and measure.</p>
+      </div>
+
+      <div class="voice-cards">
+        <article class="voice-card reveal">
+          <div class="voice-card-head">
+            <span class="tag">Months 1–2</span>
+            <span class="status">Speak</span>
+          </div>
+          <h3>Spoken navigation</h3>
+          <p>Natural turn prompts and hazard calls generated from the same navigation frames the display already uses — queued on-device, voiced with PyAI Speak.</p>
+          <p class="measure">Measure: prompt comprehension at 25–30 km/h, background wind noise, missed-turn rate.</p>
+        </article>
+        <article class="voice-card reveal">
+          <div class="voice-card-head">
+            <span class="tag">Months 3–4</span>
+            <span class="status">Hear + Recap</span>
+          </div>
+          <h3>The ride, read back to you</h3>
+          <p>Dictate a note mid-ride or at the coffee stop. PyAI Hear transcribes it; a Recap-style summary stitches it to speed, elevation and sensor data into a spoken debrief.</p>
+          <p class="measure">Measure: transcription accuracy outdoors, summary usefulness, bilingual EN/中文 quality.</p>
+        </article>
+        <article class="voice-card reveal">
+          <div class="voice-card-head">
+            <span class="tag">Months 4–6</span>
+            <span class="status">Omni</span>
+          </div>
+          <h3>A coach you can ask</h3>
+          <p>Hands-free questions on the move — &ldquo;how far to the climb?&rdquo;, &ldquo;what&rsquo;s my average?&rdquo; — answered by a realtime Omni agent grounded in the current ride.</p>
+          <p class="measure">Measure: response latency, interruption handling, rider trust in a 50-rider field trial.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan -->
+  <section class="section" id="plan">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">The next six months</p>
+        <h2>A clear plan to put voice on the bike.</h2>
+        <p class="section-lead">CADELOQ One already streams structured ride and navigation data. That makes it an unusually direct testbed for speech: every prompt can be tied to a real GPS event, and every session can be measured on a real road.</p>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="when">Month 1–2</span>
+          <div>
+            <h3>Voice pipeline &amp; on-road audio</h3>
+            <p>Integrate PyAI Speak for turn and hazard prompts across BLE. Run supervised tests with 10 riders on mixed urban and climbing routes; tune phrasing, timing and volume.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when">Month 3–4</span>
+          <div>
+            <h3>Ride notes &amp; spoken debrief</h3>
+            <p>Add Hear for voice notes and post-ride transcription. Summarise each ride into a short spoken briefing, in English and Chinese, delivered in the companion app.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when">Month 5–6</span>
+          <div>
+            <h3>Realtime coach beta &amp; field trial</h3>
+            <p>Ship an Omni-powered ask-your-ride beta to 50 riders. Publish latency, comprehension and satisfaction results, then decide what graduates to the shipping product.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="plan-note reveal">
+        <h3>Why this fits PyAI</h3>
+        <p>Our device generates clean, event-tagged ride data and a committed early-adopter community of cyclists. PyAI gives us the low-latency speech, multilingual voices and conversation intelligence to turn that stream into a safer, more useful ride — without building a speech stack from scratch.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="section section-alt" id="team">
+    <div class="container team-grid">
+      <div class="reveal">
+        <p class="eyebrow">The team</p>
+        <h2>Built by people who ride.</h2>
+        <p class="section-lead">CADELOQ is an independent cycling-technology studio. We build the whole stack — enclosure, firmware, encrypted BLE link and companion app — because the riding experience breaks when any one layer is an afterthought.</p>
+        <p class="section-lead">We are starting with CADELOQ One: a computer that is quiet when it should be, loud when it matters, and honest about what it can do.</p>
+      </div>
+      <article class="founder-card reveal">
+        <div class="founder-avatar" aria-hidden="true">XW</div>
+        <div>
+          <h3>Xudong Wang</h3>
+          <p class="role">Founder &amp; Engineer</p>
+          <p>Firmware, BLE security and the companion app. Background in Rust backend services and ESP32-S3 embedded development, with a habit of riding the routes he tests.</p>
+          <a class="text-link" href="https://github.com/trueWangSyutung" target="_blank" rel="noopener">github.com/trueWangSyutung <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container contact-inner reveal">
+      <div>
+        <p class="eyebrow">Get in touch</p>
+        <h2>Want to test CADELOQ One, or build the voice layer with us?</h2>
+        <p class="section-lead">We are looking for riders, cycling clubs and partners who care about safer, quieter interfaces on the bike.</p>
+      </div>
+      <a class="button button-large" href="https://github.com/trueWangSyutung" target="_blank" rel="noopener">Reach us on GitHub</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-word">CADELOQ<span class="brand-q">Q</span></span>
+      <p>Smart Cycling Computer</p>
+    </div>
+    <p class="footer-note">CADELOQ One is in active development; specifications and voice features are subject to change.</p>
+    <p class="footer-copy">© <span id="year">2026</span> CADELOQ · <a href="https://github.com/trueWangSyutung" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
